@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartLab Internship - Alessandra Roleda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="smartlab-style.css">
+</head>
+<body>
+    <!-- Back Button -->
+    <a href="index.html" class="back-button">← Back to Portfolio</a>
+
+    <!-- Project Header -->
+    <section class="project-header">
+        <div class="header-content">
+            <h1 class="project-title">SmartLab Internship</h1>
+            <p class="project-subtitle">Developing and optimizing features for WorkSpace ERP System</p>
+            
+            <div class="project-meta">
+                <div class="meta-item">
+                    <span>📅</span>
+                    <span>January 2026 - March 2026</span>
+                </div>
+                <div class="meta-item">
+                    <span>👤</span>
+                    <span>Software Engineering Intern</span>
+                </div>
+                <div class="meta-item">
+                    <span>🏢</span>
+                    <span>SmartLab, Pulau Pinang</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="overview-section">
+        <h2 class="section-heading">Project Overview</h2>
+        
+        <div class="overview-content">
+            <div class="overview-text">
+                <p>
+                    During my internship at SmartLab, I worked on their flagship ERP system called "WorkSpace", 
+                    which helps organizations manage their operations efficiently.
+                </p>
+                <p>
+                    My primary responsibilities included developing new dashboard features, optimizing existing 
+                    code for better performance, and implementing user interface improvements using ClassicASP, 
+                    HTML, CSS, and SQL Server Management Studio (SSMS).
+                </p>
+                <p>
+                    This experience allowed me to work on real-world enterprise applications and collaborate 
+                    with a professional development team.
+                </p>
+            </div>
+            
+            <div class="tech-stack">
+                <h3>Technologies Used</h3>
+                <div class="tech-list">
+                    <span class="tech-tag">ClassicASP</span>
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">SQL Server</span>
+                    <span class="tech-tag">SSMS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="screenshots-section">
+        <h2 class="section-heading">Project Screenshots</h2>
+
+        <!-- Screenshot 1 with Carousel -->
+        <!-- ✏️ EDIT: Add/remove images in the carousel -->
+        <div class="screenshot-item">
+            <div class="screenshot-container">
+                <!-- Carousel Container -->
+                <div class="carousel">
+                    <div class="carousel-inner">
+                        <!-- Add your images here - duplicate the carousel-slide div for each image -->
+                        <div class="carousel-slide active">
+                            <img src="Images/workplace1.png" alt="Dashboard Overview 1" class="screenshot-image">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="Images/workplace2.png" alt="Dashboard Overview 2" class="screenshot-image">
+                        </div>
+                        <div class = "carousel-slide">
+                            <img src="Images/workplace3.png" alt = "Dashboard Overview 3" class="screenshot-image">
+                        </div>
+                    </div>
+                    <!-- Navigation Arrows -->
+                    <button class="carousel-btn prev" onclick="moveSlide(-1, 0)">‹</button>
+                    <button class="carousel-btn next" onclick="moveSlide(1, 0)">›</button>
+                    <!-- Dots Navigation -->
+                    <div class="carousel-dots">
+                        <span class="dot active" onclick="currentSlide(0, 0)"></span>
+                        <span class="dot" onclick="currentSlide(1, 0)"></span>
+                        <!-- Add more dots to match your images -->
+                    </div>
+                </div>
+
+                <div class="screenshot-description">
+                    <h3>Organizer Dashboard</h3>
+                    <p>
+                        The main dashboard displays key metrics and analytics in an easy-to-understand format. 
+                        Features include real-time data visualization, customizable widgets, and quick access to 
+                        frequently used functions.
+                    </p>
+                    <ul>
+                        <li>Real-time data updates</li>
+                        <li>Interactive charts and graphs</li>
+                        <li>Responsive grid layout</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screenshot 2 with Carousel (Reverse Layout) -->
+        <div class="screenshot-item">
+            <div class="screenshot-container reverse">
+                <!-- Carousel Container -->
+                <div class="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-slide active">
+                            <img src="Images/workplace5_learningHistory.png" alt="User Interface 1" class="screenshot-image">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="Images/workplace6_assessmentPerformanceReport.png" alt="User Interface 2" class="screenshot-image">
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev" onclick="moveSlide(-1, 1)">‹</button>
+                    <button class="carousel-btn next" onclick="moveSlide(1, 1)">›</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" onclick="currentSlide(0, 1)"></span>
+                        <span class="dot" onclick="currentSlide(1, 1)"></span>
+                    </div>
+                </div>
+
+                <div class="screenshot-description">
+                    <h3>Code Optimization</h3>
+                    <p>
+                        Optimized the code for the Training Management and Assessment Report pages by including date range validation, progressive flushing, and eliminating nested query loops. 
+                    </p>
+                    <ul>
+                        <li>Efficient Search Filters</li>
+                        <li>Efficient Excel Generation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screenshot 3 - Single Image (No Carousel) -->
+        <div class="screenshot-item">
+            <div class="screenshot-container">
+                <!-- Simple Image Container (No Carousel) -->
+                <div class="single-image">
+                    <img src="Images/workplace4_staffReportFeature.png" alt="Staff Report Page" class="screenshot-image">
+                </div>
+
+                <div class="screenshot-description">
+                    <h3>Staff Report Page</h3>
+                    <p>
+                        Developed the Staff Report page which displayed information regarding the Staff, Classes, and Training Dates. 
+                    </p>
+                    <ul>
+                        <li>Efficient Search Filters</li>
+                        <li>Efficient Excel Generation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel JavaScript -->
+    <script>
+        // Initialize carousel indices for each carousel
+        let slideIndices = [0, 0, 0, 0]; // One for each carousel section
+
+        // Move slide by n positions for carousel at carouselIndex
+        function moveSlide(n, carouselIndex) {
+            const carousels = document.querySelectorAll('.carousel');
+            const carousel = carousels[carouselIndex];
+            const slides = carousel.querySelectorAll('.carousel-slide');
+            const dots = carousel.querySelectorAll('.dot');
+            
+            slideIndices[carouselIndex] += n;
+            
+            // Loop around
+            if (slideIndices[carouselIndex] >= slides.length) {
+                slideIndices[carouselIndex] = 0;
+            }
+            if (slideIndices[carouselIndex] < 0) {
+                slideIndices[carouselIndex] = slides.length - 1;
+            }
+            
+            showSlide(carouselIndex);
+        }
+
+        // Jump to specific slide
+        function currentSlide(n, carouselIndex) {
+            slideIndices[carouselIndex] = n;
+            showSlide(carouselIndex);
+        }
+
+        // Show the current slide
+        function showSlide(carouselIndex) {
+            const carousels = document.querySelectorAll('.carousel');
+            const carousel = carousels[carouselIndex];
+            const slides = carousel.querySelectorAll('.carousel-slide');
+            const dots = carousel.querySelectorAll('.dot');
+            
+            // Hide all slides
+            slides.forEach(slide => {
+                slide.classList.remove('active');
+            });
+            
+            // Remove active from all dots
+            dots.forEach(dot => {
+                dot.classList.remove('active');
+            });
+            
+            // Show current slide
+            slides[slideIndices[carouselIndex]].classList.add('active');
+            dots[slideIndices[carouselIndex]].classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
